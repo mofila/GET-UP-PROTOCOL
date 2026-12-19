@@ -1,0 +1,100 @@
+
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#242522;color:#D8FF02;font:17px/1.75 "Microsoft JhengHei",sans-serif;--g:#D8FF02;--p:#7E4EE7}main,nav,footer{width:min(1180px,90%);margin:auto}nav,footer,.row{display:flex;align-items:center;justify-content:space-between;gap:20px}nav{height:82px}a{color:inherit;text-decoration:none;font-weight:400}nav a:hover,em,small{color:var(--g)}em{font-style:normal}small,.mono{font:400 14px monospace;letter-spacing:2px}.brand{font:900 20px monospace}.brand b{background:var(--g);color:#242522;padding:4px 7px}header{border-bottom:1px solid #242522}.hero,section{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:5%;padding:82px 0}.hero{padding:52px 0}.art{width:100%;display:block}h1,h2,h3,p{margin:0}h1{font:400 clamp(60px,7.9vw,105px)/1.25 "Microsoft JhengHei",sans-serif;letter-spacing:-.06em;margin:12px 0}h2{font-size:clamp(32px,4vw,54px);line-height:1.3;margin:12px 0 24px}p{color:#D8FF02;margin:16px 0;max-width:33em}.cta,button{display:inline-block;background:var(--g);color:#242522;border:0;padding:13px 24px;font:400 17px sans-serif;cursor:pointer}.cta{margin-top:12px;box-shadow:5px 5px #7E4EE7}.cta:hover,button:hover{background:#D8FF02}.info{border:1px solid #242522;display:grid;grid-template-columns:1fr 1.3fr 1fr}.info div{padding:24px 3vw;font-size:clamp(19px,2vw,27px);font-weight:400}.info div+div{border-left:1px solid #242522}.info small{display:block;font-size:13px;margin-bottom:6px}section+section,footer{border-top:1px solid #242522}strong{color:var(--p)}.screen{background:#242522;padding:30px;border:1px solid #7E4EE7;box-shadow:7px 7px #7E4EE7}.screen button{background:transparent;color:#D8FF02;border:1px solid #7E4EE7;width:19%;padding:12px 0}.screen button[aria-pressed=true],.screen button:hover{background:var(--g);color:#242522}.screen h3{font-size:26px;margin-top:20px}.screen p{min-height:3.5em}.strip{background:#D8FF02;color:#242522;padding:13px;width:min(250px,75%);margin:12px auto;text-align:center;transform:rotate(-6deg);box-shadow:14px 14px #7E4EE7}.strip svg{width:100%;display:block;margin:7px auto}footer{padding:32px 0;font-size:14px}li{padding:8px}li::marker{color:var(--g);font-weight:bold}
+@media(max-width:800px){.hero,section,.info{grid-template-columns:1fr;gap:28px;padding:42px 0}.hero{padding-bottom:16px}.art{max-width:490px;margin:auto}.info{gap:0;padding:0}.info div{padding:14px 18px}.info div+div{border:0;border-top:1px solid #242522}nav{font-size:14px;height:66px}.row,nav{gap:12px}.brand{font-size:16px}.brand span{display:none}.screen{padding:20px}footer{flex-wrap:wrap}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+        /* 五關互動模擬器 SVG 動畫 */
+        .scan-line {
+            animation: scanMove 4.2s linear infinite;
+        }
+        @keyframes scanMove {
+            0% { transform: translateY(0px); opacity: 0.25; }
+            15% { opacity: 0.95; }
+            85% { opacity: 0.95; }
+            100% { transform: translateY(290px); opacity: 0.25; }
+        }
+
+        .muscle-pulse {
+            animation: musclePulse 1.4s steps(4) infinite;
+        }
+        @keyframes musclePulse {
+            0%, 100% { opacity: 0.45; }
+            50% { opacity: 1; }
+        }
+
+        .core-vibe {
+            animation: coreShake 0.2s steps(2) infinite alternate;
+        }
+        @keyframes coreShake {
+            0% { transform: translate(0px, 0px); }
+            100% { transform: translate(3px, -2px); }
+        }
+
+        .spin-ring {
+            transform-origin: 470px 168px;
+            animation: slowSpin 8s linear infinite;
+        }
+        @keyframes slowSpin {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+#matrix-canvas{position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.27}
+#stageSvg{display:block;width:100%;background:#242522;margin:18px 0 0}
+.screen{min-width:0}.screen .mono{min-height:0;margin-top:0}
+@media(max-width:800px){.screen{padding:14px}}
+.brand{width:164px;min-width:0}
+.brand img,h1 img{display:block;width:100%;height:auto}
+.hero>div{min-width:0}
+h1{max-width:540px;margin:18px 0 24px}
+nav .row{flex-shrink:0}
+@media(max-width:480px){.brand{max-width:34vw}nav .row{gap:8px;font-size:clamp(12px,3.6vw,14px)}}
+
+@font-face{font-family:Cubic;src:url(Cubic_11.woff2);font-display:swap}
+@font-face{font-family:Taipei;src:url(Taipei.ttf);font-display:swap}
+body{font:18px/36px Taipei,"Microsoft JhengHei",sans-serif}
+header{position:sticky;top:0;z-index:10;background:var(--dark);transition:background-color .25s;border-bottom:1px solid #D8FF0240}
+:root{--dark:#242522;scroll-padding-top:96px}
+header.scrolled{background:rgba(36,37,34,.74);backdrop-filter:blur(14px)}
+nav,small,.mono,h1,h2,h3,.cta,button,.info,footer,footer b,svg text{font-family:Cubic,monospace;font-weight:400;font-synthesis:none}
+nav a[aria-current],nav a:hover{border-bottom:3px solid var(--g)}
+nav a{padding-block:6px}nav .brand{border:0}
+h1,h2{font-size:48px;line-height:60px;margin:12px 0 24px;letter-spacing:0}
+h3,.info div,.screen h3{font-size:24px;line-height:36px}
+small,.mono,.info small{font-size:16px;line-height:24px;letter-spacing:1px}
+p,li{color:#D8FF02db}strong{color:var(--g)}
+.info,section+section,footer,.info div+div{border-color:#D8FF0255}
+.info,.screen{background:#242522ed}.screen button{color:var(--g)}
+.cta:hover,button:hover{transform:translate(2px,2px)}
+#matrix-canvas{opacity:.16}
+.story{grid-template-columns:2fr 3fr;align-items:start}
+.story article+article{margin-top:36px}
+.story h3{border-left:6px solid var(--p);padding-left:16px}
+.story p{margin:8px 0 0}
+figure{margin:0}figure img{width:100%;display:block}
+#photo figure{max-width:420px;justify-self:center}
+#photo{grid-template-columns:1.1fr 1fr}
+#tabs{display:flex;justify-content:space-between}
+@media(max-width:800px){.story,#photo{grid-template-columns:1fr}h1,h2{font-size:36px;line-height:48px}.info div{font-size:20px}#photo figure{order:2}nav .row{white-space:nowrap}body{font-size:17px;line-height:30px}}
+@media(max-width:400px){.brand{max-width:27vw}nav .row{gap:6px;font-size:12px}}
+
+/* Taut pixel chain below the sticky navigation */
+header{border-bottom:0}
+header::after{
+ content:"";
+ display:block;
+ height:12px;
+ background: center / 40px 12px repeat-x url("chain.svg");
+ pointer-events:none;
+}
+
+#photo .strip{background:#efeefa;color:#242522;order:0;letter-spacing:1px;font-size:14px;margin:30px auto}
+.prints>div figure{margin-bottom:24px}
+
+.printer{width:min(100%,384px);justify-self:center;min-width:0}
+.machine{position:relative;z-index:1;background:#7E4EE7;border:4px solid #242522;outline:2px solid #D8FF02;display:flex;align-items:center;justify-content:space-between;padding:10px 5% 24px;font:16px Cubic,monospace}
+.machine span{background:#242522;padding:7px}
+.machine button{padding:8px;font-size:16px}
+.machine::after{content:"";position:absolute;bottom:-6px;left:8%;right:8%;height:12px;background:#242522;box-shadow:0 -3px #D8FF02}
+.feed{overflow:hidden;padding-bottom:44px}
+#photo .feed .strip{margin:0 auto;transform-origin:50% 0;transform:translateY(10px) rotate(-3deg);box-shadow:8px 8px #7E4EE7}
+.printer.waiting .strip{visibility:hidden}
+@media(max-width:380px){.machine span,.machine button{font-size:13px}}
